@@ -1,2 +1,2 @@
-# sleep_and_mood
-Sleep and mood
+# Sleep and mood
+Analysing daily mood ratings against sleep duration to find if more sleep correlates with higher happiness scores
