@@ -1,0 +1,57 @@
+---
+title: "Sleep and social anxiety"
+output: github_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Load package
+
+```{r load package}
+library(tidyverse)
+library(janitor)
+library(ggthemes)
+```
+
+## Load dataset
+
+```{r load dataset, echo=FALSE}
+
+# Read the file using the saved path
+raw_data <- read.csv("/Users/kaiserenrose/Library/CloudStorage/OneDrive-UniversityofGlasgow/Data-science/sleep_and_mood/raw_data/enhanced_anxiety_dataset.csv")
+```
+
+## Tidy column names
+
+```{r tidy column names}
+# Automatically converts "Old Column" to "old_column"
+tidy_name_data <- clean_names(raw_data)
+```
+
+## Select columns
+
+```{r select required data}
+# Selects only the age and height columns
+selected_data <- tidy_name_data %>% 
+  select(sleep_hours, anxiety_level_1_10)
+```
+
+## Visualise data
+
+```{r visualisation}
+# Creates an empty graph
+ggplot(data = selected_data,
+       mapping = aes(x = sleep_hours, y = anxiety_level_1_10))+
+  geom_point(mapping = aes(color = sleep_hours)) +
+  geom_smooth(method = "lm")+
+  scale_x_continuous(breaks = 1:12, limits = c(0, 12), minor_breaks = NULL) +
+  scale_y_continuous(breaks = 1:10, limits = c(0, 10), minor_breaks = NULL) +
+  theme_minimal() +
+  labs(
+    title = "Social Anxiety and Sleep Hours",
+    subtitle = "Relationship between social anxiety level and sleep hours",
+    x = "Sleep Hours", y = "Social Anxiety Level (1-10)", color = "Sleep Hours")
+```
+
