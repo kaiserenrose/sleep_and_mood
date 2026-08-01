@@ -62,8 +62,7 @@ ggplot(data = selected_data,
   scale_y_continuous(breaks = 1:10, limits = c(0, 10), minor_breaks = NULL) +
   theme_minimal() +
   labs(
-    title = "Social Anxiety and Sleep Hours",
-    subtitle = "Relationship between social anxiety level and sleep hours",
+    title = "Relationship between social anxiety level and sleep hours",
     x = "Sleep Hours", y = "Social Anxiety Level (1-10)", color = "Sleep Hours")
 ```
 
