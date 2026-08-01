@@ -1,2 +1,2 @@
 # Sleep and social anxiety
-Analysing daily mood ratings against sleep duration to find if more sleep correlates with higher happiness scores
+Analysing self-reported social anxiety ratings against sleep hours to find if more sleep correlates with social anxiety level.
