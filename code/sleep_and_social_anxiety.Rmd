@@ -20,7 +20,7 @@ library(ggthemes)
 ```{r load dataset, echo=FALSE}
 
 # Read the file using the saved path
-raw_data <- read.csv("/Users/kaiserenrose/Library/CloudStorage/OneDrive-UniversityofGlasgow/Data-science/sleep_and_mood/raw_data/enhanced_anxiety_dataset.csv")
+raw_data <- read.csv("/Users/kaiserenrose/Library/CloudStorage/OneDrive-UniversityofGlasgow/Data-science/sleep_and_social_anxiety/raw_data/enhanced_anxiety_dataset.csv")
 ```
 
 ## Tidy column names
